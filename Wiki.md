@@ -1,4 +1,4 @@
-## Colunas relevantes e mini dicionário:
+## Colunas relevantes e mini dicionário
 
 Sexo do Docente
 

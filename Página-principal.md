@@ -36,3 +36,5 @@ Copy/paste this URL into your browser when you connect for the first time,
 to login with a token:
 http://(b41990cc3348 or 127.0.0.1):8888/?token=154899aebefe13fddac3d9f63f2943b030fcfbc00db5d7fc
 ```
+
+![Imagem Jupyter](https://drive.google.com/open?id=19PBgYrGlJvhC-U_Kn4anY1HP-IYhkTEQ)
